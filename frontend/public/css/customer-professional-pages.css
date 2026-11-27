@@ -1402,6 +1402,7 @@ body.customer-professional .eyebrow {
 }
 
 body.customer-professional .hero h3 {
+  color: #fff !important;
   margin: 0 !important;
   font-family: "Fraunces", serif !important;
   font-size: clamp(2rem, 4vw, 3.4rem) !important;
