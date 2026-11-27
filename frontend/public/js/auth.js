@@ -23,7 +23,7 @@ function confirmLogout(redirectUrl = '../index.html') {
                 <div class="modal-dialog modal-dialog-centered">
                     <div class="modal-content">
                         <div class="modal-header">
-                            <h5 class="modal-title" id="logoutConfirmModalLabel">Confirm Logout</h5>
+                            <h5 class="modal-title" id="logoutConfirmModalLabel" style="color:#fff !important;">Confirm Logout</h5>
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                         </div>
                         <div class="modal-body text-center">
