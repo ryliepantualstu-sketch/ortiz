@@ -591,6 +591,7 @@ body.customer-professional .main-content > h2 {
 }
 
 .page-hero h2 {
+  color: #fff !important;
   margin: 0;
   font-family: "Fraunces", serif;
   font-size: clamp(1.9rem, 3vw, 3rem);
